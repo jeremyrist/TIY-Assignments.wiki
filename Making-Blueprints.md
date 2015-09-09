@@ -1,14 +1,22 @@
 ### Nested Accordion
 
 * What does it do?
-_Shows you a bunch of yummy treats in a consistently large and blue font. Each treat shows you a smaller description that leads to other smaller descriptions and so on. Every time you click on a word it shifts you to the top of the page with what you just clicked as the top-left-ist corner.
+
+_Shows you a bunch of yummy treats in a consistently large and blue font. Each treat shows you a smaller description that leads to other smaller descriptions and so on. Every time you click on a word it shifts you to the top of the page with what you just clicked as the top-left-ist corner._
+
   * What interactive elements exist?
-All the words for the labels are clickable.
+
+_All the words for the labels are clickable._
+
   * How do you interact with them?
-By clicking on them.
+
+_By clicking on them._
+
   * What visual effects are produced by interacting?
-The screen shifts and the arrows turn.
-* How does it do it?
+
+_The screen shifts and the arrows turn._
+
+  * How does it do it?
   * What existing HTML elements are changed?
   * What new HTML elements are created?
   * What CSS styles are used to produce the effect?
@@ -16,13 +24,21 @@ The screen shifts and the arrows turn.
 ### View Mode Switch
 
 * What does it do?
-Shows you a whole bunch of cartoon drinks and prices and add to cart buttons, 12 to be exact. 
+
+_Shows you a whole bunch of cartoon drinks and prices and add to cart buttons, 12 to be exact._
+
   * What interactive elements exist?
-Almost everything is clickable
+
+_Almost everything is clickable_
+
   * How do you interact with them?
-By clicking.
+
+_By clicking._
+
   * What visual effects are produced by interacting?
-The screen shifts.
+
+_The screen shifts._
+
 * How does it do it?
   * What existing HTML elements are changed?
   * What new HTML elements are created?
@@ -31,13 +47,21 @@ The screen shifts.
 ### Responsive Multi-Column Form
 
 * What does it do?
-Has a bunch of information questions and places to answer those questions.
+
+_Has a bunch of information questions and places to answer those questions._
+
   * What interactive elements exist?
-You can click on every blank space that is also a different color to enter your info.
+
+_You can click on every blank space that is also a different color to enter your info._
+
   * How do you interact with them?
-By clicking on them.
+
+_By clicking on them._
+
   * What visual effects are produced by interacting?
-You can watch the letters you type go into the spaces.
+
+_You can watch the letters you type go into the spaces._
+
 * How does it do it?
   * What existing HTML elements are changed?
   * What new HTML elements are created?
